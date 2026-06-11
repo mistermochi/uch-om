@@ -83,4 +83,4 @@ Duty assigned based on agreed principles. Roster accessible. Change requests app
 
 HA supports breastfeeding friendly workplace. Lactation breaks within one year after delivery. Enabling environment provided.
 
-## Appendices
+> Appendices are located in [06-appendices/](../06-appendices/)
